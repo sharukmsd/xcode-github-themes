@@ -18,3 +18,5 @@ Then open Xcode and choose a theme in:
 `Settings` -> `Fonts & Colors`
 
 If the themes do not appear immediately, restart Xcode.
+
+Generated using AI tools.
